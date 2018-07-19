@@ -1,1 +1,1 @@
-Welcome to the cakephp-tags wiki!
+- [Notes](https://github.com/dereuromark/cakephp-tags/wiki/Notes)
