@@ -36,3 +36,4 @@ ORDER BY
 LIMIT 
   20 OFFSET 0
 ```
+See https://github.com/dereuromark/cakephp-tags/tree/master/docs#searchfilter
