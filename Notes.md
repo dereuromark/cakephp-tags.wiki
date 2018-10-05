@@ -38,16 +38,16 @@ LIMIT
 ```
 See https://github.com/dereuromark/cakephp-tags/tree/master/docs#searchfilter
 
-
-
-## find(untagged) example
+## Query generated for find(untagged)
 ```sql
 SELECT 
   ...
 LEFT JOIN `tags_tagged` `NoTags` ON (
-  `fk_model` = 'Records' 
-  AND `Records`.`id` = (`NoTags`.`fk_id`)
+  `fk_model` = 'Emails' 
+  AND `Emails`.`id` = (`NoTags`.`fk_id`)
 ) 
 WHERE 
   (`NoTags`.`id`) IS NULL
 ```
+
+See https://github.com/dereuromark/cakephp-tags/tree/master/docs#untagged
