@@ -37,3 +37,17 @@ LIMIT
   20 OFFSET 0
 ```
 See https://github.com/dereuromark/cakephp-tags/tree/master/docs#searchfilter
+
+
+
+## find(untagged) example
+```sql
+SELECT 
+  ...
+LEFT JOIN `tags_tagged` `NoTags` ON (
+  `fk_model` = 'Records' 
+  AND `Records`.`id` = (`NoTags`.`fk_id`)
+) 
+WHERE 
+  (`NoTags`.`id`) IS NULL
+```
