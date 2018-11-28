@@ -1,3 +1,5 @@
+Examples using "Email" Entity
+
 ## Query generated for find(tagged) and pagination filtering
 
 Using an example as Emails Table class and emails table.
