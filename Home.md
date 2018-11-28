@@ -1,1 +1,1 @@
-- [Notes](https://github.com/dereuromark/cakephp-tags/wiki/Notes)
+- [Query results](https://github.com/dereuromark/cakephp-tags/wiki/Query-results)
